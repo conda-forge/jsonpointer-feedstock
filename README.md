@@ -188,5 +188,6 @@ Feedstock Maintainers
 =====================
 
 * [@anguslees](https://github.com/anguslees/)
+* [@pb01ka](https://github.com/pb01ka/)
 * [@xhochy](https://github.com/xhochy/)
 
